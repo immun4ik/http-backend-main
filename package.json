@@ -1,0 +1,21 @@
+{
+  "name": "tickets-backend",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "immun4ik",
+  "license": "ISC",
+  "type": "module",
+  "engines": {
+    "node": ">=16.0.0 <21.0.0"
+  },
+  "dependencies": {
+    "body-parser": "1.20.2",
+    "cors": "2.8.5",
+    "express": "4.19.2",
+    "pino": "^9.3.2",
+    "pino-pretty": "^11.2.2"
+  }
+}
